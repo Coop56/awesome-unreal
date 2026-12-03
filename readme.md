@@ -87,6 +87,7 @@
 
 ### Articles & Documentation
 
+- [Almighty UE5 GLB & FBX Import Guide](https://almighty.you/guides/import-glb-fbx-unreal-engine) - Step-by-step Unreal Engine 5 import guide (Interchange GLB & binary FBX 7.4 with embedded PBR textures) paired with an MIT-licensed animated character starter repo ([almighty-orbit-unreal](https://github.com/founden-bot/almighty-orbit-unreal)).
 - [GASDocumentation](https://github.com/tranek/GASDocumentation) - Helps fill in the gaps of the official Gameplay Ability System documentation.
 - [Samples and Tutorials](https://dev.epicgames.com/documentation/en-us/unreal-engine/samples-and-tutorials-for-unreal-engine) - Epic's official collection of templates, example projects, and tutorials.
 - [UE5 Styleguide](https://github.com/Allar/ue5-style-guide) - Guidelines for making Unreal Engine projects more consistent.
