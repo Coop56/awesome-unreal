@@ -101,6 +101,7 @@
 - [Tom Looman UE5 Tutorials](https://www.tomlooman.com/) - Various Unreal Engine focused tutorials.
 - [Unreal Directive](https://unrealdirective.com/) - Searchable Unreal Engine references, guides, articles, and tips.
 - [Unreal Garden](https://unreal-garden.com/) - Unreal Engine C++, Blueprint, and UI tutorials and documentation.
+- [Unreal Nova Academy](https://unrealnovaacademy.com) - An independent academy teaching game development with Unreal Engine 5 through project-based courses for beginners aged 13 and up, in Georgian and English.
 - [WizardCell](https://wizardcell.com/) - Unreal Engine multiplayer and gameplay framework articles.
 - [World of Level Design](https://worldofleveldesign.com/) - A whole host of tutorials dedicated to designing levels.
 
