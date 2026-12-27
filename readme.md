@@ -66,6 +66,7 @@
 - [Houdini Engine](https://github.com/sideeffects/HoudiniEngineForUnreal) - A plugin to allow integration with Houdini Digital Assets workflows.
 - [Micromegas](https://github.com/madesroches/micromegas) - Telemetry plugin and self-hosted backend that ships UE_LOG output, metrics, and traces from the editor and packaged builds to a SQL-queryable store.
 - [Ultraleap SDK](https://github.com/ultraleap/UnrealPlugin) - Enables data produced by Ultraleap's hand tracking to be used by developers inside their Unreal projects.
+- [VixWall Virtual Production LED Wall Calculator](https://vixwall.com/tools/virtual-production-led-wall-calculator) - Free, no-login browser tool for Unreal Engine / ICVFX virtual production teams to scope curved LED volume dimensions (P2.6/P1.9/P1.56), 3840 vs 7680 Hz refresh, moiré-safe talent distance, and 208V 3-phase power.
 
 ### World Building
 
