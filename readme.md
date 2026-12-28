@@ -31,15 +31,21 @@
 
 ### Gameplay
 
+- [Enhanced Camera System](https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem) - UE 5.8+ modular push/pop camera stack driven by GameplayTag DataAssets with anti-clipping occlusion caching (MIT).
+- [Gameplay Interaction Framework](https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework) - UE 5.8+ replicated interaction framework with atomic contention locks, TTL lease expiration, and latency-compensated holds (MIT).
+- [Gameplay Inventory Framework](https://github.com/1SHAMAY1/Plugin-GameplayInventoryFramework) - UE 5.8+ fragment-based inventory framework using PrimaryDataAssets and per-instance dynamic parameter isolation (MIT).
+- [Gameplay Quest Framework](https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework) - UE 5.8+ zero-tick quest framework powered by inverted GameplayTag event routing and FastArraySerializer deltas (MIT).
 - [PBCharacterMovement](https://github.com/ProjectBorealis/PBCharacterMovement) - HL2-style, classic FPS movement for Unreal Engine implemented in C++.
 - [SPUD](https://github.com/sinbad/SPUD) - Save game state and streaming level persistence solution.
 - [SUQS](https://github.com/sinbad/SUQS) - Data driven quest system.
 - [UE4-CustomGravityPlugin](https://github.com/HoussineMehnik/UE4-CustomGravityPlugin) - Custom gravity plugin.
 - [ue4-targetsystemplugin](https://github.com/mklabs/ue4-targetsystemplugin) - Dark Souls inspired camera lock on and targeting system plugin.
+- [Unreal Essential Suite](https://github.com/1SHAMAY1/Unreal-Essential-Suite) - Collection of 8 standalone MIT-licensed UE 5.8+ C++ plugins with 124/124 passing headless tests.
 
 ### Locomotion
 
 - [ALS-Community](https://github.com/dyanikoglu/ALS-Community) - Replicated and optimized community version of Advanced Locomotion System V4.
+- [Character Locomotion System](https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem) - UE 5.8+ replicated CharacterMovementComponent extension for parkour and locomotion states with compact bit-flag replication (MIT).
 
 ### Networking
 
@@ -57,6 +63,7 @@
 
 ### UI
 
+- [Common Frontend UI](https://github.com/1SHAMAY1/Plugin-CommonFrontendUI) - UE 5.8+ CommonUI frontend framework with data-driven settings menus and per-tab hybrid auto-save/buffered apply modes (MIT).
 - [Custom Shape Button](https://github.com/JanSeliv/CustomShapeButton) - Allows you to make buttons of any shape.
 - [MDFastBinding](https://github.com/DoubleDeez/MDFastBinding) - A versatile and performant alternative to property bindings.
 - [Settings Widget Constructor](https://github.com/JanSeliv/SettingsWidgetConstructor) - Automatically generate UI for your game settings.
@@ -65,7 +72,9 @@
 
 - [Houdini Engine](https://github.com/sideeffects/HoudiniEngineForUnreal) - A plugin to allow integration with Houdini Digital Assets workflows.
 - [Micromegas](https://github.com/madesroches/micromegas) - Telemetry plugin and self-hosted backend that ships UE_LOG output, metrics, and traces from the editor and packaged builds to a SQL-queryable store.
+- [TypeMigrator](https://github.com/1SHAMAY1/Plugin-TypeMigrator) - UE 5.8+ editor plugin exporting Blueprints (CDO diffs, SCS, K2Node metadata) to Schema v2 JSON for analysis and C++ migration (MIT).
 - [Ultraleap SDK](https://github.com/ultraleap/UnrealPlugin) - Enables data produced by Ultraleap's hand tracking to be used by developers inside their Unreal projects.
+- [Validate All Assets](https://github.com/1SHAMAY1/Plugin-ValidateAllAssets) - UE 5.8+ editor asset validator for corrupt assets, broken references, circular dependencies, redirectors, and multi-convention naming rules (MIT).
 
 ### World Building
 
